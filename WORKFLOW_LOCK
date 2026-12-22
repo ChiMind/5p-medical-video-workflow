@@ -1,0 +1,10 @@
+{
+  "version": "1.10.1",
+  "baseline": {
+    "workflow.txt": "8bfdff989fbcc2a9b4014a5f32c76064123242d62daef2f694e3b784d1fa7f87",
+    "项目模板.json": "1b3a35f9a0a86f6cdaa0b0c8c43026c24334890c6f4e7075d771426a549272a2",
+    "命名规范.md": "9ff3e22196f169e6cc38b8972b91fdb3e7f940e28ef071906b347f4456efb932",
+    "check_video_names.py": "28c095d831f00fa97bd83fdbd44577ec508c265042c637bc3a6ce2a844faa5a5",
+    "SKILL.md": "98c08ff7857df9d1897def5c2b6bbfe94d050db43ce5d2b3144adbe981444d5b"
+  }
+}
