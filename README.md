@@ -2,6 +2,14 @@
 
 基于 v1.10.1 的可移植 Codex Skill。将仓库克隆到 ~/.codex/skills/5p-medical-video-workflow 并重新打开会话。用 “$5p-medical-video-workflow 继续制作这期访谈” 调用。使用 Python 3.9+、FFmpeg 和 ffprobe。下载与本地识别按需准备 yt-dlp 和 Whisper。百度接入需另行配置本机授权客户端。无内置凭据、媒体、字体或自动发布功能。
 
+## 交付后自动清理
+
+按[交付收尾流程](交付收尾.md)在剪辑前登记原片，制作中登记已经替代的临时视频，归档前封存交付包。整套验收后，技能在同一轮执行收尾。仅处理当前项目和轮次内已登记的文件，保留原片、正式成片、归档副本、字幕、工程和质检证据。遇到文件变化、交付缺项或待办时停止清理。旧项目未登记的文件保持原样。
+
+- 在 macOS 或 Linux 上使用。项目目录 `jobs/` 和清理日志只保存在本机，禁止提交到仓库。
+- `plan` 预检不删除文件，`finish` 执行清理并复验。设置 `cleanup.enabled` 为 `false` 可保留本轮所有中间文件。脚本不在后台扫描磁盘。
+- 在技能根目录运行 `python3 -B test_finish_delivery.py`，使用临时目录和合成视频验证，无需真实课程文件。
+
 ## v1.10.1 视频命名更新
 
 下载本仓库中的 5p-medical-video-workflow-v1.10.1.zip 并解压，将其中的 5p-medical-video-workflow 目录放入 ~/.codex/skills。克隆本仓库时可直接用仓库根目录作为技能目录。二者选一种即可。

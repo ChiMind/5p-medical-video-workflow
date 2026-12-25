@@ -42,5 +42,14 @@
       "passed": false,
       "evidence": []
     }
+  },
+  "cleanup": {
+    "enabled": true,
+    "revision": "r01",
+    "local_sources": [],
+    "planned_videos": [],
+    "keep": [],
+    "pending": [],
+    "jobs_finished": false
   }
 }

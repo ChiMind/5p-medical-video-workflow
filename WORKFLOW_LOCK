@@ -2,10 +2,13 @@
   "version": "1.10.1",
   "baseline": {
     "workflow.txt": "78ff22780636dd66b8ed56bb7d576affa7a49720c582c1cb902fb4b89a82afc9",
-    "项目模板.json": "1b3a35f9a0a86f6cdaa0b0c8c43026c24334890c6f4e7075d771426a549272a2",
+    "项目模板.json": "c88b32fdab5372d5ba248e51eee7f2de1a3f6ea76b4f18d95b26cdeeee04c4b8",
     "命名规范.md": "ad4c096a5c026801672f5aec0b218f264ad9587485dc29a8208845c411b25f49",
     "check_video_names.py": "28c095d831f00fa97bd83fdbd44577ec508c265042c637bc3a6ce2a844faa5a5",
-    "SKILL.md": "915aaaa9e97c6cd7594a07a12271830377a4a7841817461c8e3e7093fe2c80c9",
-    "caption_style.py": "81303906362f690c905b1864a35aaa2e3d52d6777801b5b715b701a2b7bbd27e"
+    "SKILL.md": "a9d295368b51e52459ac6a1889461e436471e5587605c2735c924d73c637edad",
+    "caption_style.py": "81303906362f690c905b1864a35aaa2e3d52d6777801b5b715b701a2b7bbd27e",
+    "finish_delivery.py": "f362f8447c07469d5eea1226e090ac5a04a5647e9fdd93e1dda8f4389a93939f",
+    "交付收尾.md": "609db89634b18738196284c67ef1367db8ec71404196aa543b4d056e37beb111",
+    "verify_release_gates.py": "a3484dd00dceff1d38bdd2368bd05cffe4670b0c572a8da7b487ecc71c311fcd"
   }
 }
